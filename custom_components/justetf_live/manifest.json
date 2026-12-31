@@ -4,10 +4,10 @@
   "codeowners": ["@marq24"],
   "config_flow": true,
   "dependencies": ["recorder"],
-  "documentation": "https://github.com/marq24/ha-justetf-live/blob/main/README.md",
+  "documentation": "https://github.com/marq24/ha-justetf-live",
   "integration_type": "hub",
   "iot_class": "cloud_push",
   "issue_tracker": "https://github.com/marq24/ha-justetf-live/issues",
   "requirements": [],
-  "version": "2026.11.1"
+  "version": "2027.1.0"
 }
